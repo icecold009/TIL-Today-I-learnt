@@ -7,7 +7,7 @@ A collection of small snippets, tips, and concepts I've picked up during my codi
 ---
 
 <!-- AUTO:COUNT:START -->
-![TILs](https://img.shields.io/badge/TILs-44-blue?style=for-the-badge)
+![TILs](https://img.shields.io/badge/TILs-45-blue?style=for-the-badge)
 <!-- AUTO:COUNT:END -->
 ![Maintained](https://img.shields.io/badge/Maintained%3F-daily-red?style=for-the-badge)
 ![Learning](https://img.shields.io/badge/Learning-System%20Design-yellow?style=for-the-badge)
@@ -34,6 +34,7 @@ The list below is generated from the top-level topic folders.
 * [Networking](./Networking) - 6 notes
 * [OS concurrency](./OS%20concurrency) - 5 notes
 * [Security](./Security) - 3 notes
+* [Scripting](./Scripting) - 1 notes
 * [System design](./System%20design) - 9 notes
 <!-- AUTO:TOPICS:END -->
 
